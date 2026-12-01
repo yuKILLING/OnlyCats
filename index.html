@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Анализ котиков</title>
+    <link rel="stylesheet" href="style/main.css" />
+    <link rel="stylesheet" href="style/widget1.css" />
+    <link rel="stylesheet" href="style/widget2.css" />
+    <link rel="stylesheet" href="style/widget3.css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <div class="container">
+      <header>
+        <h1>Анализ производства котиков</h1>
+      </header>
+
+      <div id="widget1">
+        <h2>Общие показатели</h2>
+        <div class="numbers" id="numbers"></div>
+        <div class="card">
+          <h3>Выпуск по месяцам</h3>
+          <div id="month-chart"></div>
+        </div>
+      </div>
+
+      <div id="widget2" class="card">
+        <h2>Производство деталей</h2>
+        <label for="kind-select">Вид котика:</label>
+        <select id="kind-select">
+          <option value="all">Все</option>
+          <option value="рыжий">Рыжий</option>
+          <option value="серый">Серый</option>
+        </select>
+        <div class="parts-head">
+          <span>Деталь</span><span class="quantity">Количество</span>
+        </div>
+        <div id="parts-list"></div>
+      </div>
+
+      <div id="widget3" class="card">
+        <h2>Сравнение бригад</h2>
+        <p class="note">Лучшие бригады по производству в час:</p>
+        <div id="team-list"></div>
+      </div>
+    </div>
+  </body>
+</html>

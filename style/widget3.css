@@ -1,0 +1,30 @@
+.team-row {
+  margin: 17px 0;
+}
+
+.team-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.team-title span {
+  color: #737d8b;
+  text-align: right;
+}
+
+.progress {
+  height: 13px;
+  overflow: hidden;
+  background: #edf0f4;
+  border-radius: 8px;
+}
+
+.progress div {
+  height: 100%;
+  background: #C6D8FF;
+  border-radius: 8px;
+}
+

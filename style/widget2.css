@@ -1,0 +1,21 @@
+.parts-head,
+.part-row {
+  display: grid;
+  grid-template-columns: 1fr 100px;
+  gap: 12px;
+  padding: 10px 8px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.parts-head {
+  color: #737d8b;
+  font-size: 12px;
+}
+
+.part-row b {
+  text-align: right;
+}
+
+.quantity {
+  text-align: right;
+}
